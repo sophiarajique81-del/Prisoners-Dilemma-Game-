@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>prisoner's dilemma</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+    button {
+      margin: 10px;
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+    input {
+      padding: 8px;
+      font-size: 16px;
+    }
+  </style>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+</head>
+<body>
+  <h1>Cooperate or Defeat</h1>
+
+  <p>
+    <input type="text" id="playerName" placeholder="Enter your name (optional)">
+    <button onclick="registerPlayer()">Join Game</button>
+  </p>
+  <p id="status"></p>
+
+  <p>
+    <button onclick="choose('Cooperate')">🤝 Cooperate</button>
+    <button onclick="choose('Defect')">🖕🏼 Defect</button>
+  </p>
+  
+  <p>
+  <button onclick="resetGame()">🔄 Reset Game</button>
+  </p>
+
+  <p id="result"></p>
+
+  <script>
+  const firebaseConfig = {
+  apiKey: "AIzaSyAabLtOB_pIademG6EofEii3rbqOngAPuA",
+  authDomain: "prisoner-s-dilemma-a4f56.firebaseapp.com",
+  databaseURL: "https://prisoner-s-dilemma-a4f56-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "prisoner-s-dilemma-a4f56",
+  storageBucket: "prisoner-s-dilemma-a4f56.appspot.com",
+  messagingSenderId: "226453693227",
+  appId: "1:226453693227:web:96de6c974d14fadd371b6e",
+  measurementId: "G-32QPK6KMC5"
+};
+
+    firebase.initializeApp(firebaseConfig);
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
